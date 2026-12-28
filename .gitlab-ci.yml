@@ -6,7 +6,7 @@ stages:
   image: espressif/idf:v5.5.4
   stage: build
   tags:
-    - build
+    - pn_firmware_build
   script:
     - cd examples/${EXAMPLE_NAME}
     - idf.py select-board --board ${BOARD_NAME}
